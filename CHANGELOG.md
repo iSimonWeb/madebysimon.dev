@@ -6,6 +6,11 @@ All notable changes to madebysimon.dev. The format follows
 
 ## [Unreleased]
 
+## [0.7.4] - 2026-11-20
+
+- Node 26.13.1 is the minimum: the November 2026 Node.js security release is
+  fixed there, so `engines` moves from 26.12.1 to 26.13.1.
+
 ## [0.7.3] - 2026-11-06
 
 - Dependency patches from Dependabot: Astro 7.4.5, Tailwind CSS and its Vite
