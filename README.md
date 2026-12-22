@@ -9,7 +9,7 @@ from Fontsource.
 
 ## Running it
 
-Needs Node 22.23 or newer.
+Needs Node 26.13.1 or newer (`engines` in `package.json`).
 
 ```bash
 npm install
