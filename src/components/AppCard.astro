@@ -20,7 +20,7 @@ const { app } = Astro.props;
     width={112}
     height={112}
     densities={[2, 3]}
-    class="-mt-2 -ml-1 size-28"
+    class:list={app.iconFullBleed ? 'mt-1 mb-1 size-24 rounded-[22%]' : '-mt-2 -ml-1 size-28'}
   />
   <h3 class="text-[26px] leading-tight font-semibold">
     {app.href ? (

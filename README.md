@@ -1,7 +1,7 @@
 # madebysimon.dev
 
-The studio site for Made by Simon: Windows apps on the Microsoft Store, and the
-tools we build at the Italian Ministry of Culture.
+The studio site for Made by Simon: apps for Windows and Kodi, and the tools we
+build at the Italian Ministry of Culture.
 
 Built with [Astro](https://astro.build) (static output, no client JavaScript by
 default) and [Tailwind CSS v4](https://tailwindcss.com). Fonts are self-hosted

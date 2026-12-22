@@ -6,6 +6,15 @@ All notable changes to madebysimon.dev. The format follows
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-22
+
+- Next, our Kodi skin, joins the apps. The whole card links to its install page
+  at kodi.madebysimon.dev, and its logo gets rounded corners, since the artwork
+  fills its square where Ultimate Desktop Cleaner's is a cut-out.
+- The apps are no longer only for Windows, so the Apps heading, the intro and
+  the site's description now say Windows and Kodi. The placeholder card reads
+  "Another one": "Next one" beside an app called Next looked like its sequel.
+
 ## [0.7.4] - 2026-11-20
 
 - Node 26.13.1 is the minimum: the November 2026 Node.js security release is

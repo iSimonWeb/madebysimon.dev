@@ -5,7 +5,7 @@ export const site = {
   email: 'hello@madebysimon.dev',
   title: 'Made by Simon: small, solid software',
   description:
-    'Windows apps on the Microsoft Store, and the web tools Simon builds at the Italian Ministry of Culture. Made in Rome.',
+    'Apps for Windows and Kodi, and the web tools Simon builds at the Italian Ministry of Culture. Made in Rome.',
 };
 
 export const nav = [
