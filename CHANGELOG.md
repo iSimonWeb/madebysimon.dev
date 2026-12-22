@@ -6,6 +6,12 @@ All notable changes to madebysimon.dev. The format follows
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-22
+
+- The site is in American English throughout. The Intranet Portal and Library
+  Manager cards still had British spellings beside Next's new text, and the
+  copy rules in `CONTEXT.md` now say which one we use.
+
 ## [0.8.0] - 2026-12-22
 
 - Next, our Kodi skin, joins the apps. The whole card links to its install page

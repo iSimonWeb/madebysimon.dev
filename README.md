@@ -33,7 +33,7 @@ machine, install the browser once with
 - `src/components/`: the building blocks (`MarkFull`, `MarkSmall`, `AppCard`,
   `WorkCard`, `Button`...), with the page sections in `sections/`.
 - `src/styles/global.css`: the brand tokens in Tailwind's `@theme`. Tailwind's
-  default colours are switched off, so `bg-ink`, `text-muted` and friends are
+  default colors are switched off, so `bg-ink`, `text-muted` and friends are
   the whole palette.
 - `brand/`: the mark masters. `CONTEXT.md` has the brand rules.
 - `reference/site-mockup.html`: the design-canvas export the page was rebuilt

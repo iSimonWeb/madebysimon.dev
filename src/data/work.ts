@@ -19,7 +19,7 @@ export const work: Project[] = [
     icon: { src: intranetPortalIcon },
     kind: 'Intranet',
     description:
-      'The home page for everyone working in the building, laid out as a bento grid: news, alerts, safety teams and the canteen menu each get their own tile. The contact book reads its directory from the Helpdesk, colour-coded icons jump straight to the office services, and admins edit it all behind Microsoft sign-in.',
+      'The home page for everyone working in the building, laid out as a bento grid: news, alerts, safety teams and the canteen menu each get their own tile. The contact book reads its directory from the Helpdesk, color-coded icons jump straight to the office services, and admins edit it all behind Microsoft sign-in.',
     tags: ['React', 'Vite', 'Express', 'MongoDB', 'Entra ID'],
   },
   {
@@ -44,7 +44,7 @@ export const work: Project[] = [
     icon: { src: libraryManagerIcon, tile: true },
     kind: 'Web app',
     description:
-      'Runs a Ministry library in Rome. Readers sign in with their Microsoft account, browse the catalogue and request loans, while librarians keep track of every copy, loan and request. New books arrive by Excel import, with details and covers filled in from Google Books and Open Library. And the emails look right even in Outlook’s dark mode.',
+      'Runs a Ministry library in Rome. Readers sign in with their Microsoft account, browse the catalog and request loans, while librarians keep track of every copy, loan and request. New books arrive by Excel import, with details and covers filled in from Google Books and Open Library. And the emails look right even in Outlook’s dark mode.',
     tags: ['React', 'TypeScript', 'Express', 'PostgreSQL', 'Drizzle ORM', 'Entra ID'],
   },
 ];

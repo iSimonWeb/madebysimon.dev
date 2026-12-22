@@ -3,7 +3,7 @@
 @import '@fontsource-variable/red-hat-mono/wght.css';
 
 /*
- * Brand tokens. Clearing Tailwind's palette means only these colours exist as
+ * Brand tokens. Clearing Tailwind's palette means only these colors exist as
  * utilities (bg-ink, text-muted, border-line-on-dark...).
  * A dark theme later would redefine these same variables, not add new ones.
  */

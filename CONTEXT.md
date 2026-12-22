@@ -77,7 +77,7 @@ Reference: `reference/site-mockup.html` (exported from the design canvas — inl
 6. **Contact** — big `hello@madebysimon.dev` link.
 7. **Footer** (dark) — inverted small mark, © Made by Simon, links madebysimon.dev · GitHub · Instagram.
 
-Rules for copy: don't mention user counts at work. "Ministry of Culture" by name is fine. No internal hostnames, IPs or screenshots of internal tools.
+Rules for copy: American English, always. Don't mention user counts at work. "Ministry of Culture" by name is fine. No internal hostnames, IPs or screenshots of internal tools.
 
 ### Open items to confirm with Simon
 - Whether the Library Manager card may name the Biblioteca Di Falco. For now it says "a Ministry library in Rome".
